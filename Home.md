@@ -1,1 +1,1 @@
-This documentation has moved to: http://fluentassertions.com/documentation/
+This documentation has moved to: https://fluentassertions.com/introduction
