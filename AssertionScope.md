@@ -1,1 +1,1 @@
-This documentation has moved to http://fluentassertions.com/AssertionScope.html.
+This documentation has moved to https://fluentassertions.com/introduction#assertion-scopes.
