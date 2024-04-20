@@ -4,4 +4,4 @@
 * Responsibilities
   * `AssertionScope` tracks reportable data and throws the failure exception (either immediately or upon disposal)
   * An `AssertionScope` can have a context 
-  * The `AssertionChain calculates the caller identifier (and include the context of the `AssertionScope`)
+  * The `AssertionChain` calculates the caller identifier (and include the context of the `AssertionScope`)
